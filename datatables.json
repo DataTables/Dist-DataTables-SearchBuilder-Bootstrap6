@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/searchBuilder.bootstrap6.js",
+        "js/searchBuilder.bootstrap6.min.js",
+        "js/searchBuilder.bootstrap6.min.mjs",
+        "js/searchBuilder.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/searchBuilder.bootstrap6.css",
+        "css/searchBuilder.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/searchBuilder.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/SearchBuilder",
+    "last-tag": "2.1.1",
+    "last-sync": "9ab5106706426cd0840828dd2888bda612729721"
+}
