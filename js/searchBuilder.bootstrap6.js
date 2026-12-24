@@ -1,11 +1,11 @@
-/*! SearchBuilder Bootstrap 5 styling 2.1.1 for DataTables
+/*! SearchBuilder Bootstrap 6 styling 2.1.1 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
 (function(factory){
 	if (typeof define === 'function' && define.amd) {
 		// AMD
-		define(['datatables.net-bs6', 'datatables.net-searchbuilder'], function (dt) {
+		define(['datatables.net-bs', 'datatables.net-searchbuilder'], function (dt) {
 			return factory(window, document, dt);
 		});
 	}
@@ -20,7 +20,7 @@
 				
 				var DataTable = root.DataTable ?
 					root.DataTable :
-					require('datatables.net-bs6')(root);
+					require('datatables.net-bs')(root);
 
 				if (! root.DataTable.SearchBuilder) {
 					require('datatables.net-searchbuilder')(root);
@@ -32,7 +32,7 @@
 		else {
 			var DataTable = window.DataTable ?
 				window.DataTable :
-				require('datatables.net-bs6');
+				require('datatables.net-bs');
 
 			if (! window.DataTable.SearchBuilder) {
 				require('datatables.net-searchbuilder');
@@ -50,22 +50,22 @@
 
 
 Object.assign(DataTable.SearchBuilder.classes, {
-    clearAll: 'btn btn-secondary dtsb-clearAll'
+    clearAll: 'theme-secondary btn-outline dtsb-clearAll'
 });
 Object.assign(DataTable.Group.classes, {
-    add: 'btn btn-secondary dtsb-add',
-    clearGroup: 'btn btn-secondary dtsb-clearGroup',
-    logic: 'btn btn-secondary dtsb-logic',
-    search: 'btn btn-secondary dtsb-search'
+    add: 'theme-secondary btn-outline dtsb-add',
+    clearGroup: 'theme-secondary btn-outline dtsb-clearGroup',
+    logic: 'theme-secondary btn-outline dtsb-logic',
+    search: 'theme-secondary btn-outline dtsb-search'
 });
 Object.assign(DataTable.Criteria.classes, {
-    condition: 'form-select dtsb-condition',
-    data: 'dtsb-data form-select',
-    delete: 'btn btn-secondary dtsb-delete',
+    condition: 'form-control dtsb-condition',
+    data: 'dtsb-data form-control',
+    delete: 'theme-secondary btn-outline dtsb-delete',
     input: 'form-control dtsb-input',
-    left: 'btn btn-secondary dtsb-left',
-    right: 'btn btn-secondary dtsb-right',
-    select: 'form-select',
+    left: 'theme-secondary btn-outline dtsb-left',
+    right: 'theme-secondary btn-outline dtsb-right',
+    select: 'form-control',
     value: 'dtsb-value'
 });
 

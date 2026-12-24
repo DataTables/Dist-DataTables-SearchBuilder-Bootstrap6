@@ -1,27 +1,27 @@
-/*! SearchBuilder Bootstrap 5 styling 2.1.1 for DataTables
+/*! SearchBuilder Bootstrap 6 styling 2.1.1 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
-import DataTable from 'datatables.net-bs6';
+import DataTable from 'datatables.net-bs';
 import SearchBuilder from 'datatables.net-searchbuilder';
 
 Object.assign(DataTable.SearchBuilder.classes, {
-    clearAll: 'btn btn-secondary dtsb-clearAll'
+    clearAll: 'theme-secondary btn-outline dtsb-clearAll'
 });
 Object.assign(DataTable.Group.classes, {
-    add: 'btn btn-secondary dtsb-add',
-    clearGroup: 'btn btn-secondary dtsb-clearGroup',
-    logic: 'btn btn-secondary dtsb-logic',
-    search: 'btn btn-secondary dtsb-search'
+    add: 'theme-secondary btn-outline dtsb-add',
+    clearGroup: 'theme-secondary btn-outline dtsb-clearGroup',
+    logic: 'theme-secondary btn-outline dtsb-logic',
+    search: 'theme-secondary btn-outline dtsb-search'
 });
 Object.assign(DataTable.Criteria.classes, {
-    condition: 'form-select dtsb-condition',
-    data: 'dtsb-data form-select',
-    delete: 'btn btn-secondary dtsb-delete',
+    condition: 'form-control dtsb-condition',
+    data: 'dtsb-data form-control',
+    delete: 'theme-secondary btn-outline dtsb-delete',
     input: 'form-control dtsb-input',
-    left: 'btn btn-secondary dtsb-left',
-    right: 'btn btn-secondary dtsb-right',
-    select: 'form-select',
+    left: 'theme-secondary btn-outline dtsb-left',
+    right: 'theme-secondary btn-outline dtsb-right',
+    select: 'form-control',
     value: 'dtsb-value'
 });
 
